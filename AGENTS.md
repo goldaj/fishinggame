@@ -21,3 +21,5 @@
 ## Socle commun des agents
 
 Lorsque le référentiel privé du propriétaire est accessible via un accès autorisé ou une installation locale, charger ses instructions et les skills pertinents à une révision approuvée. Les règles locales, autorisations, branches et validations restent prioritaires. Signaler les accès manquants et ne pas publier de contenu privé. Cette intégration ne constitue pas une autorisation de déploiement, d'opération financière ou d'expérimentation.
+
+Pour le contrôle facultatif du manifeste WebP, lire [PROJECT_TOOLKIT.md](PROJECT_TOOLKIT.md). Conserver le test historique autonome, les fichiers de jeu et le profil local. Rejouer les comparaisons avant toute mise à jour de la révision épinglée. Le [journal de conversation](docs/CHATGPT_PROJECT_HISTORY.md) reste le point de reprise.

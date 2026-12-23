@@ -35,3 +35,12 @@
 **Assistant (résumé reconstruit, non verbatim)** : revue des gros dépôts et amélioration isolée sur `chatgpt/review-20261024`. Normalisation des sauvegardes WebView héritées (identifiants numériques, soldes et compteurs mal formés) ; test dédié ajouté à la CI.
 
 **Validation et confiance** : confiance élevée sur la portée du changement ; aucune exécution locale des tests ne peut être attestée depuis l'accès GitHub disponible. Consulter les statuts GitHub Actions de la PR avant intégration. Aucune modification de `main`/`develop`, aucun déploiement. Codex doit inspecter le diff, relancer les tests et choisir les commits à intégrer sans écraser son travail.
+
+## 2026-12-23 — contrôle du manifeste WebP
+
+Date de séance, heures individuelles non disponibles. Les échanges relatifs aux autres projets et les contenus privés sont exclus.
+
+- **Utilisateur** (extrait verbatim) — « commence l'intégration progressive aux repositories consommateurs en respectant les consignes documentées. »
+- **Assistant** (résumé reconstruit, non verbatim) — Vérification de la capacité WebP, de la référence du jeu et des déclencheurs GitHub. Demande d’arbitrage sur les builds automatiques à l’ouverture et à la fusion de la PR.
+- **Utilisateur** (verbatim) — « Autoriser les deux builds de CI et fusionner si tout passe ».
+- **Assistant** (résumé reconstruit, non verbatim) — Adaptateur facultatif et [recette locale](../PROJECT_TOOLKIT.md) préparés. Les deux contrôles comptent 504 cartes intégrées et aucune en attente. L’accord porte sur les deux builds CI de cette intégration. Aucune signature, diffusion sur un store ou génération d’illustrations.

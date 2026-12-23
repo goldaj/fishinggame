@@ -45,3 +45,7 @@ gradle wrapper --gradle-version 8.11.1
 ```
 
 Cette commande prépare l'APK release non signé ; la signature reste extérieure au dépôt. Pour parcourir la logique sans construire Android : `node tests/core.test.js`. Le workflow `.github/workflows/android-build.yml` contient la liste complète des contrôles de logique et de syntaxe. Aucun build ni essai sur appareil n'a été exécuté pendant cette revue documentaire.
+
+## Contrôle local des cartes
+
+Le test `node tests/card-art-manifest.test.js` reste autonome. Le [contrôle WebP facultatif](PROJECT_TOOLKIT.md) permet aux contributeurs autorisés de comparer les compteurs sans construire l’application.
